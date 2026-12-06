@@ -10,7 +10,7 @@ object Dependencies {
 
   lazy val circeGeneric = "io.circe" %% "circe-generic" % "0.14.5"
 
-  lazy val circeParser = "io.circe" %% "circe-parser" % "0.14.5"
+  lazy val circeParser = "io.circe" %% "circe-parser" % "0.14.17"
 
   lazy val akka = "com.typesafe.akka" %% "akka-actor-typed" % "2.8.3"
 
